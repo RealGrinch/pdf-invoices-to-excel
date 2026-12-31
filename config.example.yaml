@@ -1,0 +1,19 @@
+# Настройки pdf-invoices-to-excel. Передаются через --config config.example.yaml
+
+# auto — MinerU, если установлен, иначе pdfplumber (только PDF с текстовым слоем)
+# mineru — всегда MinerU (нужен для сканов и фото)
+# pdfplumber — только PDF с текстовым слоем, без OCR
+engine: auto
+
+# Уровень MinerU: standard (рекомендуется, читает русские сканы), basic, flash.
+# basic и flash в MinerU 4.5 не распознают кириллицу на сканах.
+mineru_tier: standard
+
+# Допустимое расхождение сумм в рублях
+tolerance: 0.01
+
+# Отдельный лист Excel на каждый документ
+per_document_sheets: true
+
+# Кэш результатов MinerU (пустая строка — без кэша)
+cache_dir: .cache/mineru

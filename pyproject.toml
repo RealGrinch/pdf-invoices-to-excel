@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-invoices-to-excel"
+version = "1.0.0"
+description = "Demo: invoices, price lists and scans (PDF, PNG, JPG) to a formatted Excel workbook with totals validation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Grinch" }]
+keywords = ["pdf", "ocr", "invoice", "excel", "mineru", "demo"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "pdfplumber>=0.11",
+    "openpyxl>=3.1",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+# MinerU ставится отдельно: нужен для сканов и фото (OCR). Лицензия MinerU — своя, см. README.
+mineru = ["mineru>=4.0,<5"]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "reportlab>=4.0",
+    "pillow>=10.0",
+    "pypdfium2>=4.30",
+]
+
+[project.scripts]
+pdf-invoices-to-excel = "pdf_invoices_to_excel.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/TonyGrey13/pdf-invoices-to-excel"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "W"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["pdf_invoices_to_excel"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

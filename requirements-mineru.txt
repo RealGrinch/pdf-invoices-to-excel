@@ -1,0 +1,3 @@
+# MinerU для сканов и фото (OCR). Ставится отдельно: pip install -r requirements-mineru.txt
+# MinerU распространяется под собственной лицензией (Apache 2.0 с дополнительными условиями), см. README.
+mineru>=4.0,<5
