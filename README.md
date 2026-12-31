@@ -2,7 +2,7 @@
 
 **Русский** · [English](README.en.md)
 
-![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://github.com/TonyGrey13/pdf-invoices-to-excel/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/pdf-invoices-to-excel/actions/workflows/ci.yml)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://github.com/RealGrinch/pdf-invoices-to-excel/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/pdf-invoices-to-excel/actions/workflows/ci.yml)
 
 Программа переносит PDF-счета, прайс-листы и сканы документов в оформленную книгу Excel и проверяет итоги. Работает локально, без OpenAI.
 
@@ -30,7 +30,7 @@
 Нужен Python 3.11 или новее.
 
 ```bash
-git clone https://github.com/TonyGrey13/pdf-invoices-to-excel.git
+git clone https://github.com/RealGrinch/pdf-invoices-to-excel.git
 cd pdf-invoices-to-excel
 python -m venv .venv
 ```

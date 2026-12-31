@@ -2,7 +2,7 @@
 
 [Русский](README.md) · **English**
 
-![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://github.com/TonyGrey13/pdf-invoices-to-excel/actions/workflows/ci.yml/badge.svg)](https://github.com/TonyGrey13/pdf-invoices-to-excel/actions/workflows/ci.yml)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://github.com/RealGrinch/pdf-invoices-to-excel/actions/workflows/ci.yml/badge.svg)](https://github.com/RealGrinch/pdf-invoices-to-excel/actions/workflows/ci.yml)
 
 Convert PDF invoices, price lists and scanned documents into a formatted Excel workbook and check the totals. Runs locally without OpenAI.
 
@@ -30,7 +30,7 @@ For accounting, procurement, and anyone who processes source documents: a folder
 Python 3.11 or newer is required.
 
 ```bash
-git clone https://github.com/TonyGrey13/pdf-invoices-to-excel.git
+git clone https://github.com/RealGrinch/pdf-invoices-to-excel.git
 cd pdf-invoices-to-excel
 python -m venv .venv
 ```

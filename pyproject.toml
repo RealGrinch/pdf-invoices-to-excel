@@ -40,7 +40,7 @@ dev = [
 pdf-invoices-to-excel = "pdf_invoices_to_excel.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/TonyGrey13/pdf-invoices-to-excel"
+Homepage = "https://github.com/RealGrinch/pdf-invoices-to-excel"
 
 [tool.setuptools.packages.find]
 where = ["src"]
